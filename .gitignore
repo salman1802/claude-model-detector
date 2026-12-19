@@ -1,4 +1,7 @@
 node_modules/
 config.json
 *.log
+
+# Env / secrets
+!.env.example
 config.bat
