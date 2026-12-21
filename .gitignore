@@ -4,4 +4,7 @@ config.json
 
 # Env / secrets
 !.env.example
+
+# Env / secrets
+!.env.example
 config.bat
